@@ -1,7 +1,7 @@
-from datetime import date, datetime
+
 from enum import Enum
 from typing import List, Optional
-
+from datetime import date, datetime, timezone
 from sqlmodel import Field, Relationship, SQLModel
 
 
@@ -75,7 +75,7 @@ class User(SQLModel, table=True):
     password_hash: str = Field(nullable=False)
     role: UserRole = Field(default=UserRole.USER, nullable=False)
     is_blocked: bool = Field(default=False, nullable=False)
-    created_at: datetime = Field(default_factory=datetime.utcnow, nullable=False)
+    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc), nullable=False)
 
     # Relations
     orders: List["Order"] = Relationship(back_populates="user")

@@ -18,17 +18,17 @@ INSERT INTO USERS (
     is_blocked
 ) VALUES
     (
-        'alice',
-        'HASH_DEMO_A_REMPLACER',
-        'USER',
-        0
-    ),
-    (
-        'bob_bloque',
-        'HASH_DEMO_A_REMPLACER',
-        'USER',
-        1
-    );
+    'alice',
+    '$2b$12$5qkVAf4rXUQMaTbmWBMGsO2MIC0lZp7xP8hbOH16S57jPUM9Jj/vS',
+    'USER',
+    0
+),
+(
+    'bob_bloque',
+    '$2b$12$RbNPI94EEvXmeTr3Ist8EumW5YwtVxuiv.xyibpd2BFZxEs35is5i',
+    'USER',
+    1
+);
 
 
 -- ============================================================

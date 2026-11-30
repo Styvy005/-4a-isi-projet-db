@@ -86,3 +86,18 @@ erDiagram
         int quantity
         float unit_price
     }
+## Comptes de démonstration
+
+| Utilisateur | Mot de passe | État |
+|---|---|---|
+| `alice` | `Demo123!` | Compte utilisateur actif |
+| `bob_bloque` | `Demo123!` | Compte volontairement bloqué |
+
+Ces comptes sont exclusivement destinés aux tests.
+
+Les mots de passe sont enregistrés sous forme de hash bcrypt dans `seed.sql`.
+
+Pour créer un administrateur :
+
+```bash
+python create_admin.py <chemin-vers-la-base.db>

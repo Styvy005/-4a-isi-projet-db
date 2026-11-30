@@ -88,16 +88,16 @@ INSERT INTO MENUS (
         'Menu Etudiant Semaine',
         'Un sandwich, un dessert et une boisson',
         'WEEK',
-        '2026-11-16',
-        '2026-11-22',
+        '2026-11-30',
+        '2026-12-04',
         1
     ),
     (
         'Formule Fraicheur Jour',
         'Une salade et une bouteille d''eau',
         'DAY',
-        '2026-11-18',
-        '2026-11-18',
+        '2026-12-02',
+        '2026-12-02',
         1
     );
 

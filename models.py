@@ -127,7 +127,7 @@ class Order(SQLModel, table=True):
 
     id: Optional[int] = Field(default=None, primary_key=True)
     user_id: int = Field(foreign_key="USERS.id", nullable=False)
-    created_at: datetime = Field(default_factory=datetime.utcnow, nullable=False)
+    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc),nullable=False)
     pickup_date: date = Field(nullable=False)
     status: OrderStatus = Field(default=OrderStatus.RESERVED, nullable=False)
 

@@ -86,6 +86,7 @@ erDiagram
         int quantity
         float unit_price
     }
+```
 ## Comptes de démonstration
 
 | Utilisateur | Mot de passe | État |
